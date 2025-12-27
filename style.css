@@ -1,0 +1,132 @@
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #0d0d0d;
+    color: #f5f5f5;
+    scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(180deg, #111, #111);
+      text-align: center;
+      padding: 60px 20px 40px;
+      position: relative;
+    }
+
+    header img.foto {
+      width: 200px;   
+      height: 200px; 
+      border-radius: 50%;  
+      object-fit: cover;
+    } 
+
+    header img.fotomaratona{
+      width: 200px;
+      height:200px; 
+      border-radius: 0%;
+      object-fit: cover;
+    }
+
+    header img.fotomaratona2{
+      width: 200px;
+      height:200px; 
+      border-radius: 0%;
+      object-fit: cover;
+    }
+
+    header img.skills-container {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    .skills-container img {
+      width: 50px;
+      height: 50px; 
+      border-radius: 0%; 
+      object-fit:cover;
+    }
+
+
+    header h1 {
+      margin: 15px 0 5px;
+      font-size: 2.2em;
+      color: #fff;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+
+    /* ==== Navegação ==== */
+    nav {
+      background-color: #000;
+      padding: 10px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav ul li a {
+      color: #f5f5f5;
+      padding: 8px 16px;
+      border-radius: 4px;
+      transition: all 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      background-color: #f39c12;
+      color: #000;
+    }
+
+
+    /* ==== Social ==== */
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      margin-top: 50px;
+    }
+
+    .social-icon {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .social-icon:hover {
+      transform: scale(1.15);
+      box-shadow: 0 0 10px #f39c12;
+    }
+
+    /* ==== Animações ==== */
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      header img.profile-photo {
+        max-width: 120px;
+      }
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+      section {
+        margin: 20px;
+        padding: 20px;
+      }
+    }
